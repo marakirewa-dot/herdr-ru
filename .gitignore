@@ -4,3 +4,5 @@ node_modules/
 *.png
 local.json
 runtime.json
+pack/mods/*/gpui-kit.d.ts
+pack/mods/*/jsconfig.json
