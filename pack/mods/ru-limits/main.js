@@ -81,7 +81,7 @@ export default class UsageTab extends View {
     const results = v_flex().id("ru-usage-list").flex_1().min_h(0).overflow_y_scroll().gap(9);
     for (const [id, label] of cards) {
       const value = this.results[id];
-      const desktop = id === "zcode" || id === "deepseek" ? this.paths[id] : null;
+      const desktop = id === "deepseek" || (id === "zcode" && !this.target) ? this.paths[id] : null;
       const section = v_flex().p(13).gap(6).rounded(9).bg(t.raised)
         .child(h_flex().gap(8).items_center()
           .child(div().flex_1().text_size(14).font_semibold().text_color(t.foreground).child(label))
@@ -93,7 +93,7 @@ export default class UsageTab extends View {
             } catch { this.launchError = "Не удалось открыть " + label + "."; }
             cx.notify();
           }))));
-      if (this.target && (id === "zcode" || id === "deepseek")) section.child(sub("Аккаунт на этом ПК"));
+      if (this.target && id === "deepseek") section.child(sub("Аккаунт на этом ПК"));
       if (!value || value.message) section.child(sub(value?.message ?? "Получаем данные…"));
       for (const group of value?.groups ?? []) {
         if (group.label !== label) section.child(sub(group.label));

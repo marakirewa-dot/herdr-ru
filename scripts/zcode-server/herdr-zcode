@@ -1,0 +1,31 @@
+#!/bin/sh
+set -eu
+
+runtime="$HOME/.local/share/herdr-zcode"
+source="$runtime/current"
+export PATH="$runtime/node-v24.14.0-linux-x64/bin:$PATH"
+export ZCODE_BUILTIN_PROVIDER_CONFIG_FILE="$source/config/provider/zcode-builtin.json"
+export ZCODE_PERSONAL_PROVIDER_CONFIG_FILE="$runtime/provider_config.json"
+cli="$source/apps/zcode-cli/packages/cli/dist/zcode.cjs"
+tsx="$source/node_modules/.bin/tsx"
+
+case "${1:-tui}" in
+  quota)
+    exec "$tsx" "$source/herdr-quota.ts"
+    ;;
+  configure-model)
+    exec "$tsx" "$source/herdr-model.ts"
+    ;;
+  tui)
+    if [ "$#" -gt 0 ]; then shift; fi
+    "$tsx" "$source/herdr-model.ts"
+    exec "$tsx" "$source/herdr-terminal.ts" tui "$@"
+    ;;
+  login|logout|version|--version|-v|doctor|commands|plugins|skills|app-server|--help|-h)
+    exec node "$cli" "$@"
+    ;;
+  *)
+    "$tsx" "$source/herdr-model.ts"
+    exec "$tsx" "$source/herdr-terminal.ts" "$@"
+    ;;
+esac

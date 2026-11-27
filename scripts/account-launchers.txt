@@ -11,7 +11,7 @@ async function zcodeArgv(machine, paths) {
   }
   try {
     const result = await exec("sh", ["-c",
-      'root="${ZCODE_DIST_HOME:-$HOME/.zcode/runtime}"; command -v node >/dev/null && [ -d "$root" ] && command -v zcode',
+      'helper="$HOME/.local/bin/herdr-zcode"; if [ -x "$helper" ]; then printf "%s\\n" "$helper"; else root="${ZCODE_DIST_HOME:-$HOME/.zcode/runtime}"; command -v node >/dev/null && [ -d "$root" ] && command -v zcode; fi',
     ], { on: machine, timeout: 4500 });
     const bin = result.stdout.trim();
     return result.code === 0 && bin.startsWith("/") && !/[\r\n]/.test(bin) ? [bin, ...args] : null;

@@ -1,5 +1,5 @@
 import { appHome, exec, readTextFile } from "herdr";
-import { antigravityGroups, codexGroups, moneyRows } from "./normalize.js";
+import { antigravityGroups, codexGroups, moneyRows, zcodeGroups } from "./normalize.js";
 
 const mod = appHome() + "/mods/ru-limits";
 const noData = "Аккаунт или квота недоступны на этой машине.";
@@ -45,13 +45,28 @@ async function readDeepSeek(paths) {
   return { message: reply.status === "ready" ? "Harness не вернул кошельки в USD или CNY." : "Harness не вернул баланс." };
 }
 
+async function readZCode(target) {
+  if (!target) return { message: "Выберите сервер с подключённой подпиской Z.ai. На ПК остатки есть в «Статистика использования» → «Личный тариф»." };
+  const reply = await exec("sh", ["-c",
+    'command="$HOME/.local/bin/herdr-zcode"; [ -x "$command" ] || exit 69; exec "$command" quota',
+  ], { on: target, timeout: 26000 });
+  if (reply.code === 69) return { message: "На этой машине ещё не установлен ZCode для Herdr." };
+  const snapshot = json(reply);
+  if (snapshot.status === "needs-login") return { message: "Войдите в Z.ai в терминале ZCode на этой машине и обновите остатки." };
+  if (snapshot.status === "plan-unavailable") return { message: "Z.ai не вернул активный личный тариф для этого аккаунта." };
+  if (snapshot.status !== "ready") return { message: "ZCode не смог обновить квоту аккаунта." };
+  const groups = zcodeGroups(snapshot);
+  return groups.length ? { groups } : { message: "Z.ai не вернул окна остатка за 5 часов и неделю." };
+}
+
 export async function loadProvider(id, target) {
   const paths = await localConfig();
   try {
     if (id === "codex") return await readCodex(target, paths);
     if (id === "agy") return await readAntigravity(target, paths);
     if (id === "deepseek") return await readDeepSeek(paths);
-    return { message: "В ZCode откройте «Статистика использования» → «Личный тариф»." };
+    if (id === "zcode") return await readZCode(target);
+    return { message: noData };
   } catch {
     return { message: noData };
   }

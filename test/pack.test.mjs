@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { parse } from "acorn";
-import { antigravityGroups, codexGroups, moneyLabel, moneyRows } from "../pack/mods/ru-limits/normalize.js";
+import { antigravityGroups, codexGroups, moneyLabel, moneyRows, zcodeGroups } from "../pack/mods/ru-limits/normalize.js";
 import { commandsByAgent, identifyAgent } from "../pack/mods/ru-agent/commands.js";
 
 const read = (path) => readFileSync(new URL("../" + path, import.meta.url), "utf8").replaceAll("\r\n", "\n");
@@ -45,6 +45,20 @@ test("Harness keeps distinct currency wallets and represents an exact zero", () 
   assert.equal(moneyLabel("0E-16"), "0");
   assert.equal(moneyLabel("2.2500"), "2,25");
   assert.deepEqual(moneyRows(null), []);
+});
+
+test("ZCode shows only confirmed 5-hour and weekly model quota windows", () => {
+  const weekly = { type: "CREDIT_LIMIT", unit: 6, number: 1, percentage: 12, nextResetTime: Date.parse(reset) };
+  const short = { type: "TOKENS_LIMIT", unit: 3, number: 5, percentage: 100, nextResetTime: 0 };
+  const tools = { ...short, type: "TIME_LIMIT", percentage: 5 };
+  assert.deepEqual(zcodeGroups({ status: "ready", limits: [tools, weekly, short] }), [{
+    label: "Z.ai Coding Plan", items: [
+      { minutes: 300, remaining: 0, reset: null },
+      { minutes: 10080, remaining: 88, reset },
+    ],
+  }]);
+  assert.deepEqual(zcodeGroups({ status: "ready", limits: [tools, weekly] })[0].items.map((item) => item.minutes), [10080]);
+  assert.deepEqual(zcodeGroups({ status: "needs-login", limits: [short] }), []);
 });
 
 test("Russian aliases map to provider-specific commands", () => {

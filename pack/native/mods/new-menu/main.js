@@ -36,7 +36,7 @@ async function zcodeArgv(machine, paths) {
   }
   try {
     const result = await exec("sh", ["-c",
-      'root="${ZCODE_DIST_HOME:-$HOME/.zcode/runtime}"; command -v node >/dev/null && [ -d "$root" ] && command -v zcode',
+      'helper="$HOME/.local/bin/herdr-zcode"; if [ -x "$helper" ]; then printf "%s\\n" "$helper"; else root="${ZCODE_DIST_HOME:-$HOME/.zcode/runtime}"; command -v node >/dev/null && [ -d "$root" ] && command -v zcode; fi',
     ], { on: machine, timeout: 4500 });
     const bin = result.stdout.trim();
     return result.code === 0 && bin.startsWith("/") && !/[\r\n]/.test(bin) ? [bin, ...args] : null;
@@ -88,8 +88,9 @@ export default class NewMenu extends View {
     const agents = this.agents.filter(a => !isLegacy(a));
     const installed = agents.filter(a => a.installed);
     const nativeApps = [];
-    if (this.zcode && !installed.some(a => a.key === 'zcode')) nativeApps.push(this.row('ru-zcode', svg('icons/shell.svg').size(14), 'ZCode',
-      () => run('tab.new', { name: 'ZCode', space: space?.id, argv: this.zcode }), 'Аккаунт Z.ai'));
+    const glm = this.zcode?.[0].endsWith('/herdr-zcode');
+    if (this.zcode && (glm || !installed.some(a => a.key === 'zcode'))) nativeApps.push(this.row('ru-zcode', svg('icons/shell.svg').size(14), glm ? 'ZCode · GLM-5.4' : 'ZCode',
+      () => run('tab.new', { name: glm ? 'ZCode · GLM-5.4' : 'ZCode', space: space?.id, argv: this.zcode }), 'Аккаунт Z.ai'));
     if (!this.zcode && this.paths.zcode) nativeApps.push(this.row('ru-zcode-desktop', svg('icons/shell.svg').size(14), 'ZCode',
       () => openAccountClient(this.paths.zcode), 'Открыть на ПК'));
     if (this.paths.deepseek) nativeApps.push(this.row('ru-deepseek', svg('icons/shell.svg').size(14), 'DeepSeek Harness',

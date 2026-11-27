@@ -26,6 +26,20 @@ export function antigravityGroups(reply) {
   })).filter((g) => g.items.length > 0);
 }
 
+export function zcodeGroups(reply) {
+  if (reply?.status !== "ready" || !Array.isArray(reply.limits)) return [];
+  const items = [];
+  for (const [unit, number, minutes] of [[3, 5, 300], [6, 1, 10080]]) {
+    const limit = reply.limits.find((item) => ["TOKENS_LIMIT", "CREDIT_LIMIT"].includes(item?.type) &&
+      item.unit === unit && item.number === number && percent(item.percentage));
+    if (!limit) continue;
+    const reset = Number.isFinite(limit.nextResetTime) && limit.nextResetTime > 0
+      ? validReset(new Date(limit.nextResetTime).toJSON()) : null;
+    items.push({ minutes, remaining: 100 - limit.percentage, reset });
+  }
+  return items.length ? [{ label: "Z.ai Coding Plan", items }] : [];
+}
+
 export function windowName(minutes) {
   if (minutes === 300) return "5 часов";
   if (minutes === 10080) return "Неделя";

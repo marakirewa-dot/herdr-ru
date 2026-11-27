@@ -1,0 +1,2 @@
+scripts/zcode-server/*.sh text eol=lf
+scripts/zcode-server/herdr-zcode text eol=lf
