@@ -28,8 +28,9 @@ $runtime = Join-Path $env:LOCALAPPDATA 'HerdrRu\client'
 New-Item -ItemType Directory -Path $runtime -Force | Out-Null
 $activeManifest = Join-Path $runtime 'pack\manifest.json'
 $previousManifest = Join-Path $runtime 'previous-manifest.json'
+$newManifest = Join-Path $source 'manifest.json'
 if ((Test-Path -LiteralPath $activeManifest) -and
-    ((Get-FileHash -LiteralPath $activeManifest).Hash -ne (Get-FileHash -LiteralPath (Join-Path $source 'manifest.json')).Hash)) {
+    ([IO.File]::ReadAllText($activeManifest) -cne [IO.File]::ReadAllText($newManifest))) {
     Copy-Item -LiteralPath $activeManifest -Destination $previousManifest -Force
 }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'scripts\Start-HerdrRu.ps1') -Destination $runtime -Force
@@ -87,14 +88,16 @@ if (!$NoShortcut) {
             $item = Join-Path $directory 'Herdr Desktop.lnk'
             if (Test-Path -LiteralPath $item) {
                 $shortcut = $shell.CreateShortcut($item)
-                if ($shortcut.TargetPath -eq $HerdrExe) { $destinations += $item }
+                $ourShortcut = $shortcut.TargetPath -eq $powershell -and
+                    $shortcut.Arguments.EndsWith(('-File "{0}"' -f $launchScript), [StringComparison]::OrdinalIgnoreCase)
+                if ($shortcut.TargetPath -eq $HerdrExe -or $ourShortcut) { $destinations += $item }
             }
         }
     }
     foreach ($item in $destinations) {
         $shortcut = $shell.CreateShortcut($item)
         $shortcut.TargetPath = $powershell
-        $shortcut.Arguments = "-NoLogo -NoProfile -WindowStyle Hidden -File ""$launchScript"""
+        $shortcut.Arguments = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -WindowStyle Hidden -File ""$launchScript"""
         $shortcut.WorkingDirectory = $env:USERPROFILE
         $shortcut.IconLocation = "$HerdrExe,0"
         $shortcut.Save()

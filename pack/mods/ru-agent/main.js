@@ -43,6 +43,8 @@ export default class AgentCommands extends View {
         this.notice = "Срок действия токена истёк или токен неверен. Для подписки Z.ai используйте вкладку ZCode.";
       } else if (/Ask Codex to do anything/i.test(screen)) {
         this.notice = "Опишите задачу Codex или выберите команду ниже.";
+      } else if (this.active.kind === "agy" && /for shortcuts/i.test(screen)) {
+        this.notice = "В Antigravity знак ? открывает сочетания клавиш. Команда /лимиты показывает квоты.";
       }
       if (this.notice) cx.notify();
     } catch { /* Terminal output is optional for the command list. */ }

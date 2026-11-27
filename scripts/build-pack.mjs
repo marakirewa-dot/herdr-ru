@@ -163,7 +163,9 @@ function addAccountLaunchers(source) {
       "    this.handle = cx.focus_handle();",
     ].join("\n"))
     .replace(beforeChoices, [
-      "    const isLegacy = a => (this.zcode && a.key === 'glm-5-4' || this.paths.deepseek && !space?.machine && a.key === 'deepseek-v4-pro') && a.run?.[0] === 'opencode';",
+      "    const isLegacy = a => a.run?.[0] === 'opencode' && (",
+      "      (a.key === 'glm-5-4' && (this.zcode || this.paths.zcode)) || (a.key === 'deepseek-v4-pro' && this.paths.deepseek)",
+      "    );",
       "    const agents = this.agents.filter(a => !isLegacy(a));",
       "    const installed = agents.filter(a => a.installed);",
       "    const nativeApps = [];",
