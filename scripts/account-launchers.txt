@@ -1,0 +1,25 @@
+async function accountPaths() {
+  try { return JSON.parse(await readTextFile(appHome() + "/ru-agent-paths.json") || "{}"); }
+  catch { return {}; }
+}
+
+async function zcodeArgv(machine, paths) {
+  const args = ["tui", "--mode", "guarded"];
+  if (!machine) {
+    if (paths.zcodeTerminal) return [paths.zcodeTerminal, ...args];
+    return paths.node && paths.zcodeDist ? [paths.node, paths.zcodeDist, ...args] : null;
+  }
+  try {
+    const result = await exec("sh", ["-c",
+      'root="${ZCODE_DIST_HOME:-$HOME/.zcode/runtime}"; command -v node >/dev/null && [ -d "$root" ] && command -v zcode',
+    ], { on: machine, timeout: 4500 });
+    const bin = result.stdout.trim();
+    return result.code === 0 && bin.startsWith("/") && !/[\r\n]/.test(bin) ? [bin, ...args] : null;
+  } catch { return null; }
+}
+
+function openAccountClient(file) {
+  exec("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command",
+    "Start-Process -FilePath '" + file.replaceAll("'", "''") + "'",
+  ], { timeout: 8000 }).catch(() => {});
+}

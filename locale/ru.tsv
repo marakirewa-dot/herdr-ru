@@ -1,0 +1,410 @@
+# Exact Herdr v0.1.18 source string followed by its Russian translation.
+Spaces	Пространства
+Agents	Агенты
+Working	Работает
+Done	Готово
+Idle	Ожидает
+Blocked	Нужен ответ
+Needs you	Нужен ответ
+Settings	Настройки
+Add machine	Добавить машину
+Add machine…	Добавить машину…
+This computer	Этот ПК
+This Computer	Этот ПК
+Terminal	Терминал
+Terminals	Терминалы
+Tab	Вкладка
+Tabs	Вкладки
+Files	Файлы
+Changes	Изменения
+New space	Новое пространство
+New Space	Новое пространство
+New tab	Новая вкладка
+New terminal	Новый терминал
+Start an agent	Запустить агента
+Checking installed agents…	Проверяем установленных агентов…
+Could not check installed agents	Не удалось проверить агентов
+not installed	не установлен
+New worktree…	Создать рабочее дерево…
+Open worktree…	Открыть рабочее дерево…
+Remove worktree…	Удалить рабочее дерево…
+New worktree	Создать рабочее дерево
+Open worktree	Открыть рабочее дерево
+Remove worktree	Удалить рабочее дерево
+Rename	Переименовать
+Rename space	Переименовать пространство
+Rename tab	Переименовать вкладку
+Close	Закрыть
+Cancel	Отмена
+Save	Сохранить
+Edit	Изменить
+Confirm	Подтвердить
+Continue	Продолжить
+Connect	Подключить
+Reconnect	Переподключить
+Connect by SSH	Подключить по SSH
+Connected	Подключено
+Connecting	Подключение
+Connecting…	Подключаемся…
+Offline	Нет связи
+Disconnect	Отключить
+Delete	Удалить
+Remove	Удалить
+Open	Открыть
+Copy	Копировать
+Paste	Вставить
+Copy path	Копировать путь
+Copy Path	Копировать путь
+Copy command	Копировать команду
+Open folder	Открыть папку
+Open Folder	Открыть папку
+Choose folder	Выбрать папку
+Folder	Папка
+Search	Поиск
+Search commands…	Поиск команд…
+Search files…	Поиск файлов…
+No matches	Нет совпадений
+No results	Нет результатов
+No changes	Нет изменений
+No files	Нет файлов
+No terminals	Нет терминалов
+No agents	Нет агентов
+No agent status yet.	Агенты пока не сообщили статус.
+No agent status yet. Agents show up here when they report their status. Older versions and agents inside tmux may not.	Здесь появляются агенты, которые сообщают свой статус. Старые версии и агенты внутри tmux могут не отображаться.
+Name	Название
+Help	Справка
+commands	команды
+Command palette	Палитра команд
+Command Palette	Палитра команд
+Keyboard shortcuts	Горячие клавиши
+Shortcuts	Горячие клавиши
+Recent	Недавние
+App	Приложение
+Machine	Машина
+Machines	Машины
+All machines	Все машины
+Look	Внешний вид
+Appearance	Оформление
+Keyboard	Клавиатура
+Alerts	Уведомления
+Updates	Обновления
+Update	Обновить
+Update available	Доступно обновление
+Check for updates	Проверить обновления
+Checking for updates…	Проверяем обновления…
+Release notes	Примечания к выпуску
+What’s New	Что нового
+What's New	Что нового
+What's new	Что нового
+Privacy	Конфиденциальность
+Language	Язык
+Theme	Тема
+System	Системная
+Light	Светлая
+Dark	Тёмная
+Size	Размер
+Zoom	Масштаб
+Font	Шрифт
+Font size	Размер шрифта
+UI font size	Размер шрифта интерфейса
+Terminal font	Шрифт терминала
+UI font	Шрифт интерфейса
+Font weight	Насыщенность шрифта
+Line height	Высота строки
+Cell width	Ширина ячейки
+Scroll speed	Скорость прокрутки
+Minimum contrast	Минимальный контраст
+Font ligatures	Лигатуры
+Default	По умолчанию
+Sounds	Звуки
+Notifications	Уведомления
+Layouts	Раскладки
+Layout	Раскладка
+Switch layout	Сменить раскладку
+Restore defaults	Восстановить по умолчанию
+Reset	Сбросить
+Enabled	Включено
+Disabled	Выключено
+Enable	Включить
+Disable	Выключить
+Yes	Да
+No	Нет
+On	Вкл.
+Off	Выкл.
+Next	Далее
+Back	Назад
+Not now	Не сейчас
+Open a space	Открыть пространство
+Welcome	Знакомство
+Welcome to Herdr	Добро пожаловать в Herdr
+Drag to move	Перетащите окно
+Herdr runs your terminals in the background	Herdr сохраняет работу терминалов в фоне
+Agents tell you when they need you	Агенты сообщают, когда им нужен ответ
+Agents can start helpers	Агенты могут запускать помощников
+Your other machines, in the same window	Другие машины в одном окне
+Choose your panels	Выберите панели
+Make it yours	Настройте под себя
+One key opens everything	Быстрый доступ к командам
+Your terminals, outside this window too	Доступ к терминалам из других окон
+Feedback	Обратная связь
+Send feedback	Отправить отзыв
+Message	Сообщение
+Email	Почта
+Send	Отправить
+Preview	Предпросмотр
+Add screenshot	Добавить снимок экрана
+Remove screenshot	Удалить снимок
+Paste image	Вставить изображение
+Minimize	Свернуть
+Maximize	Развернуть
+Restore	Восстановить
+Split right	Разделить вправо
+Split down	Разделить вниз
+Split Right	Разделить вправо
+Split Down	Разделить вниз
+Close pane	Закрыть панель
+Close tab	Закрыть вкладку
+Close space	Закрыть пространство
+Zoom pane	Развернуть панель
+Unzoom pane	Восстановить размер панели
+Focus	Перейти
+Pin	Закрепить
+Unpin	Открепить
+Keep	Оставить
+Peek	Просмотр
+Stop	Остановить
+Restart	Перезапустить
+Refresh	Обновить
+Refresh…	Обновить…
+Loading…	Загрузка…
+Error	Ошибка
+Warning	Предупреждение
+Copied	Скопировано
+No folder	Папка не выбрана
+Open in Explorer	Открыть в Проводнике
+Open in Finder	Открыть в Finder
+Open in terminal	Открыть в терминале
+New file	Новый файл
+New folder	Новая папка
+Unsaved changes	Несохранённые изменения
+Modified	Изменён
+Added	Добавлен
+Deleted	Удалён
+Renamed	Переименован
+Untracked	Не отслеживается
+Staged	В индексе
+Unstaged	В рабочей копии
+Compare	Сравнить
+Show diff	Просмотреть изменения
+Open diff	Открыть изменения
+Save changes	Сохранить изменения
+Working tree	Рабочая копия
+Git changes	Изменения Git
+Branch	Ветка
+Worktree	Рабочее дерево
+Search…	Найти…
+Type a command…	Введите название команды…
+SSH host	Хост SSH
+SSH Host	Хост SSH
+SSH config	Конфигурация SSH
+Host	Хост
+Port	Порт
+Optional	Необязательно
+Address	Адрес
+Enter an SSH host	Введите адрес SSH
+Enter host	Введите хост
+hc version unknown	Версия hc неизвестна
+Up to date	Актуальная версия
+Restart to update	Перезапустить для обновления
+Update and restart	Обновить и перезапустить
+Terminal settings	Настройки терминала
+New window	Новое окно
+Quit	Выйти
+Quit Herdr	Выйти из Herdr
+Window	Окно
+Pane	Панель
+Space	Пространство
+Agent	Агент
+Mod	Мод
+Add	Добавить
+Add a machine	Добавить машину
+Add your other machines	Добавьте другие машины
+Connected ·	Подключено ·
+Go to a tab, space or agent…	Найти вкладку, пространство или агента…
+Go to space or tab…	Перейти к пространству или вкладке…
+Go to…	Перейти…
+New tab in	Новая вкладка в
+New tab on	Новая вкладка на
+New Tab	Новая вкладка
+New space on	Новое пространство на
+New Space on	Новое пространство на
+New space there	Новое пространство там
+New Space...	Новое пространство…
+Next layout	Следующая раскладка
+Next agent	Следующий агент
+Previous agent	Предыдущий агент
+Next tab	Следующая вкладка
+Previous tab	Предыдущая вкладка
+Next space	Следующее пространство
+Previous space	Предыдущее пространство
+Focus pane	Перейти к панели
+Swap pane	Поменять панели местами
+Grouped by space	По пространствам
+Priority	По срочности
+Sort agents	Сортировка агентов
+Sort agents:	Сортировка агентов:
+Pin to the top	Закрепить сверху
+Pinned	Закреплено
+Hide	Скрыть
+Show	Показать
+Run	Запустить
+Run this on	Запустить на
+Send back to	Отправить обратно в
+Branch:	Ветка:
+Folder:	Папка:
+Commit	Создать коммит
+Commit message	Сообщение коммита
+Committing…	Создаём коммит…
+Commit failed:	Не удалось создать коммит:
+Select a file to view its changes	Выберите файл, чтобы посмотреть изменения
+File list limited to 500 entries per folder and 5,000 total	Показано до 500 записей в каждой папке и до 5000 записей всего
+Showing the first 1,000 changed files	Показано до 1000 изменённых файлов
+Loading changes…	Загрузка изменений…
+Loading files…	Загрузка файлов…
+Loading file…	Загрузка файла…
+Binary file changed	Изменён двоичный файл
+Binary file · no text diff	Двоичный файл · текстовое сравнение недоступно
+Binary file · no text preview	Двоичный файл · текстовый предпросмотр недоступен
+Cannot preview this file (binary, too large, or unreadable)	Предпросмотр недоступен: файл двоичный, слишком большой или не читается
+Cannot list this folder	Не удалось открыть папку
+Cannot preview this diff (too large or unreadable)	Изменения слишком большие или не читаются
+Cannot preview this diff (too large or unreadable):	Изменения слишком большие или не читаются:
+No text diff available	Текстовое сравнение недоступно
+Not a git repository	Папка вне репозитория Git
+No uncommitted changes	Незафиксированных изменений нет
+No matching worktrees.	Подходящих рабочих деревьев нет.
+This is the repository's main checkout, not a worktree.	Это основная рабочая копия репозитория.
+This worktree is locked.	Рабочее дерево заблокировано.
+This worktree is locked:	Рабочее дерево заблокировано:
+Submodule	Подмодуль
+Type a branch name.	Введите название ветки.
+branch name	название ветки
+filter worktrees	фильтр рабочих деревьев
+main checkout	основная рабочая копия
+Couldn't check submodule	Не удалось проверить подмодуль
+Couldn't connect.	Не удалось подключиться.
+Couldn't read machines.	Не удалось получить список машин.
+Couldn't add	Не удалось добавить
+From your ssh config	Из настроек SSH
+Or type how ssh reaches it	Или введите адрес подключения SSH
+Reading machines…	Получаем список машин…
+Reading ~/.ssh/config…	Читаем ~/.ssh/config…
+Your ssh config lists no hosts	В конфигурации SSH нет хостов
+No other machines yet.	Другие машины пока не добавлены.
+Pick a host from your ssh config. Herdr connects, installs herdr-core there if it's missing, and lists that machine in the sidebar with its own spaces.	Выберите хост из конфигурации SSH. Herdr подключится, установит при необходимости herdr-core и покажет машину с её пространствами на боковой панели.
+Your computers, reached over ssh. Their terminals keep running when you disconnect.	Машины, доступные по SSH. Их терминалы продолжают работать после отключения клиента.
+Could not find the remote home folder.	Не удалось найти домашнюю папку на удалённой машине.
+This machine was rebuilt or replaced. Click to connect to the new one.	Машину переустановили или заменили. Нажмите, чтобы подключиться заново.
+Copying this computer's herdr-core. Its terminals keep running.	Копируем herdr-core с этого ПК. Терминалы продолжают работать.
+Remove machine	Удалить машину
+Removing…	Удаляем…
+Removed	Удалено
+Renaming…	Переименовываем…
+New name (addresses using the old name stop working)	Новое имя. Адреса со старым именем перестанут работать.
+The server ends your programs when your last login closes, for example when your laptop sleeps.	Сервер завершает программы после закрытия последнего сеанса входа, например при переходе ноутбука в спящий режим.
+Agents stop when you disconnect. Click for the fix.	Агенты останавливаются при отключении. Нажмите для исправления.
+No successful check. Check your connection and try again.	Проверка завершилась ошибкой. Проверьте соединение и повторите.
+Checking…	Проверяем…
+Check now	Проверить сейчас
+Checked at	Проверено в
+Update herdr-core	Обновить herdr-core
+Updated	Обновлено
+Updating…	Обновляем…
+Updating… your terminals keep running.	Обновляем. Ваши терминалы продолжают работать.
+Up to date.	Установлена актуальная версия.
+✓ Up to date	✓ Актуальная версия
+The update failed:	Не удалось обновить:
+Herdr Update	Обновление Herdr
+Close window	Закрыть окно
+Minimize window	Свернуть окно
+Maximize window	Развернуть окно
+Reset zoom	Сбросить масштаб
+Zoom in	Увеличить масштаб
+Zoom out	Уменьшить масштаб
+Size and fonts	Масштаб и шрифты
+Interface font	Шрифт интерфейса
+Terminal cell width	Ширина ячейки терминала
+Terminal font weight	Насыщенность шрифта терминала
+Terminal line height	Высота строки терминала
+Terminal scroll speed	Скорость прокрутки терминала
+Type to search fonts	Поиск шрифтов
+Use Herdr right-click menu	Открывать меню Herdr правой кнопкой
+Send right-clicks to pane	Передавать правый щелчок в панель
+Light or dark, or as your system is now.	Светлая, тёмная или системная тема.
+Theme:	Тема:
+Layout:	Раскладка:
+For the layout you're in: each layout keeps its own light and dark theme.	Светлая и тёмная темы сохраняются отдельно для каждой раскладки.
+This layout sets its own; yours shows in the others.	У этой раскладки собственное оформление. Ваш выбор действует в других раскладках.
+Reset layout	Сбросить раскладку
+Reset to the default screen	Вернуть стандартную раскладку
+Duplicate layout	Скопировать раскладку
+Duplicate mod	Скопировать мод
+Mod to copy; creates <name>-copy	Имя мода. Копия получит суффикс -copy
+Cannot read settings.json	Не удалось прочитать settings.json
+Not saved to settings.json	Не удалось сохранить settings.json
+settings.json has errors: fix it first	Исправьте ошибки в settings.json
+Keys	Клавиши
+Keybinds	Горячие клавиши
+Type to filter…	Введите текст для поиска…
+Nothing matches "	Нет совпадений для «
+↑↓ choose · ↵ open · esc close	↑↓ выбрать · ↵ открыть · Esc закрыть
+↵ create · esc cancel	↵ создать · Esc отменить
+↵ remove · esc cancel	↵ удалить · Esc отменить
+esc close	Esc закрыть
+Sounds: off	Звуки выключены
+Play sounds	Воспроизводить звуки
+Herdr's sound	Звуки Herdr
+An agent finished	Агент закончил
+An agent needs you	Агент ждёт ответа
+When an agent needs you, and when one finishes while you're not looking. A note shows in the corner either way.	Уведомление появится в углу, когда агенту понадобится ответ или он закончит работу.
+Share anonymous usage data	Делиться анонимными данными об использовании
+Usage data	Данные об использовании
+What we send	Какие данные отправляются
+Nothing is collected or sent while it's off.	Когда настройка выключена, сбор и отправка данных отключены.
+Today so far	Сегодня
+Off for now:	Сейчас выключено:
+What's new in Herdr	Что нового в Herdr
+Also fixed	Также исправлено
+Got it	Понятно
+More examples in Settings	Другие примеры в настройках
+Next tip	Следующая подсказка
+Coming from herdr?	Переходите с терминального Herdr?
+Begin an Agent	Запустить агента
+Not now? Add machine is at the bottom of the sidebar too.	Подключить машину можно и позже, через кнопку внизу боковой панели.
+The folder you're in as a tree. Open a file to read it, highlighted.	Здесь показывается дерево текущей папки. Откройте файл, чтобы прочитать его с подсветкой.
+What your agents changed: every file with its diff, and a commit box.	Здесь видны изменённые агентами файлы и строки. Отсюда можно создать коммит.
+Something off or missing? Settings › Send feedback.	О проблеме или идее можно сообщить в разделе «Настройки → Отправить отзыв».
+Something off or missing? Settings › Send feedback. We read every one.	О проблеме или идее можно сообщить в разделе «Настройки → Отправить отзыв». Мы читаем каждое сообщение.
+What happened? What did you expect?	Что произошло? Чего вы ожидали?
+Your message (up to 4000 characters). Paste or drop screenshots, up to 3.	Сообщение до 4000 знаков. Можно вставить или перетащить до трёх снимков экрана.
+Up to 3 screenshots.	До трёх снимков экрана.
+Email (optional)	Почта (необязательно)
+Email: only if you want a reply	Укажите почту, если хотите получить ответ
+Drafted by an agent: read it before sending	Черновик составил агент. Прочтите его перед отправкой
+Sending…	Отправляем…
+Sent	Отправлено
+Sent. Thanks for helping us improve Herdr.	Отправлено. Спасибо за отзыв.
+Try again	Повторить
+Unknown dialog	Неизвестное окно
+Are you sure?	Подтвердите действие
+This folder	Эта папка
+This folder is empty.	Папка пуста.
+This file is no longer available	Файл больше недоступен
+Type a new name for this space:	Введите новое имя пространства:
+Type a new name for this tab:	Введите новое имя вкладки:
+Type a name for the new space:	Введите имя нового пространства:
+Type a name for the new tab:	Введите имя новой вкладки:
+The space's terminals haven't stopped yet. Press Enter to check again.	Терминалы пространства ещё работают. Нажмите Enter, чтобы проверить снова.
+It has uncommitted changes: they will be lost.	Незафиксированные изменения будут потеряны.
+It changed since this opened. Enter again removes it anyway.	Данные изменились после открытия окна. Нажмите Enter ещё раз, чтобы удалить их.
+<1m	<1 мин

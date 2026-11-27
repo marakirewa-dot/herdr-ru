@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "palette": [
+    { "title": "Моды и раскладки", "command": "tab.new", "args": { "name": "Моды", "mod": "ru-mods" }, "words": "mods layouts галерея" }
+  ]
+}

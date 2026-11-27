@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "palette": [
+    { "title": "Лимиты и балансы", "command": "tab.new", "args": { "name": "Лимиты", "mod": "ru-limits" }, "words": "квота токены остаток usage quota баланс" }
+  ]
+}

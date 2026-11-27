@@ -1,0 +1,13 @@
+{
+  "name": "herdr-ru",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-pack.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "acorn": "8.15.0"
+  }
+}

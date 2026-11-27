@@ -1,0 +1,161 @@
+{
+  "upstreamVersion": "0.1.18",
+  "upstreamCommit": "9a9ae13d998e6ed74c76e8eb13bdeb2e1420f50c",
+  "files": [
+    {
+      "path": "frame/feedback/main.js",
+      "original": "29da2cc452b3054c15218fe23c3c542b12de018e8a797308640b0fd8b840f80b",
+      "translated": "4e940a4fefcd100ca608e1ed72709831d96d4c264c1b29ff52de2b77f28e1f9c"
+    },
+    {
+      "path": "frame/palette/main.js",
+      "original": "f8cbfb955ab3ef4474012dbb7103a7b8c5260c9c6ccde96aea6952a4980124dc",
+      "translated": "bc0bc0939afadf06af186c48f5ccfb1685febcc9ea88f82b37b7d88ff620b5d5"
+    },
+    {
+      "path": "frame/settings/main.js",
+      "original": "5118c7a9ee522d2b132fdaa38e839b62c91a52c85ff552bdd7c8ae7bade4f466",
+      "translated": "6c9adb5d30663190c7675e7f039d9140be61465bab2fe09cf164e3ecaacecedd"
+    },
+    {
+      "path": "frame/settings/release-notes.js",
+      "original": "e70004248aa6335eb31eed8d546d06a9b535b6817f9c58fa1f6858fcf1a0d62c",
+      "translated": "53f0945d4f63f6e95da3ad3b28fb07155df176eeb8ed0c8aac06bd0c7b100fea"
+    },
+    {
+      "path": "frame/welcome/main.js",
+      "original": "bb3154617830b840fa147f33fe77414b9cbc671c3e4deacd0f94bc8acd0fea6e",
+      "translated": "67f3323229001dffa3e27a7bf0159022d71b761d5d7bed4271fc9596b786dbcd"
+    },
+    {
+      "path": "frame/whatsnew/main.js",
+      "original": "eea884f676664434e3336dd8f33466be782fa24a5615c0f76f7788ef2bfc4283",
+      "translated": "b92fdc170c7a7f162be1fd176a43fa39b615c3a6d55442ba1b04df8d8dd413e4"
+    },
+    {
+      "path": "frame/whatsnew/release-notes.js",
+      "original": "e70004248aa6335eb31eed8d546d06a9b535b6817f9c58fa1f6858fcf1a0d62c",
+      "translated": "53f0945d4f63f6e95da3ad3b28fb07155df176eeb8ed0c8aac06bd0c7b100fea"
+    },
+    {
+      "path": "mods/agents/main.js",
+      "original": "ba9aedf9a3c6f5180800dab7318ee3193bef44a6aa40fe2381df6fd1a6ecba4f",
+      "translated": "ad14a4c3e7c602f706f00bc2f8e9fae98b85e345a86ad1e3734f9b8fe1588fd7"
+    },
+    {
+      "path": "mods/changes/main.js",
+      "original": "5c32d5f83781bda896b73c3078a067c195d70b550818328c0e3f074129f4e400",
+      "translated": "0eb3713cadc23a1f27636162aec2b2453c8913cadb61658d4e666e85bf2bd97a"
+    },
+    {
+      "path": "mods/confirm/main.js",
+      "original": "98247ade3daebcc2dd1454fae32ff84ee7422643a4ce2b8d4275090147d09c15",
+      "translated": "76be0a06cde7eb08d5ca04271baa62728db8484d599757c2f6403a73ebd4cdda"
+    },
+    {
+      "path": "mods/files/main.js",
+      "original": "2c9bfc19f966080744c9ac5a7381fc931a61606178ea079e2b69f72285222623",
+      "translated": "9718793fed82a2316b9be0dc14eafca9f82a8e04bfbed912b6d26c2e431ce636"
+    },
+    {
+      "path": "mods/help/main.js",
+      "original": "8b2c4668a29722da8ab65f47c70eac1b607f8676bf3a195a6400d296ed27553f",
+      "translated": "613a80d6183574f54d6aceb8672af4c8ad67b796f50e93418c6928e60d320f38"
+    },
+    {
+      "path": "mods/machine-add/main.js",
+      "original": "e2dcdbe151b5e5f53606c39d55d74ab20164626a1e308fe41bd786d432e05606",
+      "translated": "cea6e047d111e2f55c123827b040645ea49f1354df62fa3b7c4f130f7a19ace8"
+    },
+    {
+      "path": "mods/menu/main.js",
+      "original": "2f3519ba1584cd316a7557c39e27c5be404647291b80b994994e927b00c27e1e",
+      "translated": "f5052e3607e153fe741c2c56f9f5c5b859780680f5f734b76fa577b0b93fed3d"
+    },
+    {
+      "path": "mods/new-menu/main.js",
+      "original": "2fcc80ed1486c35816f662db2a619cdee1ec1d82997991ca4feb64c1212d2688",
+      "translated": "74162033d28bd699d851d9092e5164a156732d0acb3d35d7665c35cde47b800a"
+    },
+    {
+      "path": "mods/pane/main.js",
+      "original": "37a2d56e7a42da1d1f04dbe89014a873f7d21396a7008a5920a54ab5e308a457",
+      "translated": "41a2016d767962ed3f81fd3bc2e8d41222abab285e4fb3bf4f8b5e93431aea5a"
+    },
+    {
+      "path": "mods/picker/main.js",
+      "original": "35e988767d13df3e51ee40ab81cde930d0a8e11e34c4bb2ddb85c8694029e524",
+      "translated": "d83f4a5c63cc46baf392444dd13178f78ea21d7e81e55647f0b140e9a4a78ba1"
+    },
+    {
+      "path": "mods/prompt/main.js",
+      "original": "1fd138111b0b22158ddd6650d6acf5364cb41ebc7d4f61f42df0958137cd81f5",
+      "translated": "af49daee230aa8a93a83cf02287ebf584929eda90c38c30cbb330f6f97d847ff"
+    },
+    {
+      "path": "mods/spaces/main.js",
+      "original": "98bd516388acc79583c1dc0c9fd0a98cd354ca2d3e956102926b72add41e1540",
+      "translated": "44c518c1be50d2945eaef9054ca44ab557840991b11906514f97caf23c1cb5a2"
+    },
+    {
+      "path": "mods/tabs/main.js",
+      "original": "f080de08bdb18e49ddb039ea0ff186ba9c6591fe242b285b8184a793e190ea8e",
+      "translated": "dae2256648e64c909296aa38804ca8190e24ac4f1e2e120ab72c099f237b5970"
+    },
+    {
+      "path": "mods/toast/main.js",
+      "original": "4be29bedfe89622626f16284e93c8cc1323c8aef0ca648f23a5b6ace128267c6",
+      "translated": "62ccb4b2b494f4c1a090d3d58f13587196b0b86ddaba4e87212de91c7c1f7a37"
+    },
+    {
+      "path": "mods/win98/clippy.js",
+      "original": "ef209f72ae871dc51e8adc05d3d1566db337b71165af1e40c1b4f232d3d5525e",
+      "translated": "fce705af372566fc1224807be1c40e924072b512d85a818c373124a071cb5cce"
+    },
+    {
+      "path": "mods/win98/desktop.js",
+      "original": "8a03ac1ec409960c12a70d97d01e9593a88c29e7fda364f53b96d9cef0cfc768",
+      "translated": "d190f62a90ba70d10b3e1f456fe3f4ed7041aea13d5aa852e8538492455148bf"
+    },
+    {
+      "path": "mods/win98/dialog.js",
+      "original": "c7aad06a4763703ec1c7ea4e9ce0e9fa6c402452c965516a9e3cbbdb3f5f6d33",
+      "translated": "18fa1fc93338968f1776e2afebb07ae134c05b034641bf10f70dc79f63933a1b"
+    },
+    {
+      "path": "mods/win98/mines.js",
+      "original": "9df85eef95071ac681bf10617d74efe4897688801f4972aef6225dac4cca6a30",
+      "translated": "b8fbd77068dbce0a96f7bc8dfc62ff9fc7e82fee1734b2380fe665e5ba34f10f"
+    },
+    {
+      "path": "mods/win98/sol.js",
+      "original": "799fe6265433d008af4a21e5606b82d91363216db2d44f9e5d2c89f3131489f3",
+      "translated": "fbe7bcd4cc30059424259d04f6c3769655060d22c2a9cbd3733c8018426ca812"
+    },
+    {
+      "path": "mods/win98/taskbar.js",
+      "original": "34deed36d1a65021be294d6085d1f5c8f07bc8638ff1028214fa96df412da300",
+      "translated": "14f3a591c69bf5eb27a359419532d28f22d05bbbb779c585b03665e71d9da76a"
+    },
+    {
+      "path": "mods/win98/window.js",
+      "original": "76d57a3958fbf2d42189f96fafc1b7a2a4dcb6a899b7b75478f931294b47f56b",
+      "translated": "8d7b0612056d5d3745dae9525b0f12efd4c832dd5f7858dd89b6d5b07eec3d60"
+    },
+    {
+      "path": "mods/workspace-chrome/main.js",
+      "original": "a4d1cb3004e8f9dd4a4a69d81cc97570807114b95f7bd85166195746452d26d7",
+      "translated": "13a0e6e30df07e9e9e50c8423dd009c6269bf2ff33bccb9545b22d159d3ab13e"
+    },
+    {
+      "path": "mods/workspace-status/main.js",
+      "original": "ee6c874e86124c759b65b9ac657648ccaec5ed0a1588824727213f8c1f077d16",
+      "translated": "774c569660c8f5bc881509433d159f38602090f914020866ab28c24c071442b6"
+    },
+    {
+      "path": "mods/worktree/main.js",
+      "original": "0bb99ab776b60f02bb5dd034668432fdcafa7e672de225bb84084196090d99db",
+      "translated": "baa0bba9706341f386e7181c891e892f942674fe663174c42387e9a98e05c55c"
+    }
+  ]
+}
